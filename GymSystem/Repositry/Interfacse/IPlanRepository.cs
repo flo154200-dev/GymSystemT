@@ -7,5 +7,6 @@ namespace GymSystem.Repositry.Interfacse
 	{
 		Task<IEnumerable<Plans>> GetAllAsynce(CancellationToken ct = default);
 		Task<Plans?> GetPlansAsynce(int Id, CancellationToken ct = default);
+		Task<int> UpdateAsynce(CancellationToken ct = default);
 	}
 }

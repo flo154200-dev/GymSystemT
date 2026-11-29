@@ -21,5 +21,20 @@ namespace GymSystem.Repositry.Classes
 		{
 			return await _dbContext.Plans.FindAsync([Id], cancellationToken: ct);
 		}
+
+		public async Task<int> UpdateAsynce(CancellationToken ct = default)
+		{
+			try
+			{
+				return await _dbContext.SaveChangesAsync(ct);
+
+			}
+			catch (Exception ex)
+			{
+
+				Console.WriteLine(ex);
+				return 0;
+			}
+		}
 	}
 }
