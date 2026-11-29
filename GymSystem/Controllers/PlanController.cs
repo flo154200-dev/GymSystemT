@@ -64,7 +64,7 @@ namespace GymSystem.Controllers
 				TempData["ErrorMessage"] = "faild to update";
 				return RedirectToAction(nameof(Index));
 			}
-			TempData["SucssesMessage"] = "Sucsses";
+			TempData["SuccessMessage"] = "Sucsses";
 			return RedirectToAction(nameof(Index));
 
 		}
